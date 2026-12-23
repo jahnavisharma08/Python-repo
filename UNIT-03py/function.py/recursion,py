@@ -1,0 +1,57 @@
+# def fact(n):
+#      if n==1: #base case
+#          print("Base case is reached")
+#          return 1
+#      print("number of call:",n)
+#      return n*fact(n-1) #recursive call
+
+
+
+# x=999
+# result=fact(9) #final call
+# print(result)
+
+# # it store data in array formate/stack(time complaxity and time complixity matter therfore loop is more valid for code)
+# IS storege is divided or we can use as much as in one appilication
+
+# import sys 
+# print(sys.getrecursionlimit()) (to know about limit of recursion )
+
+# print("Fibonacci")
+# def fib(n):
+#     if n<=0:
+#         return 0
+#     elif n==1:
+#         return 1
+#     return fib(n-1)+fib(n-2)
+# a=7
+# for i in range (0,a+1):
+#     print(fib(i),end=" ")
+
+
+# def sum(n):
+#     if n<=0:
+#         return 0
+#     else :
+#         return n+sum(n-1)
+# print(sum(3))
+
+
+
+print('To get power with loop')
+def power(num,pow):
+    if pow==0:
+        return 1
+    return num*power(num,pow-1)
+print(power(5,4))
+
+
+print("To count digit")
+def count(n):
+    if n==0:
+        return 0
+    else:
+       return 1+ count(n//10)
+
+ 
+print(count(1056))
