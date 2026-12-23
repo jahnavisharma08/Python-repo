@@ -1,0 +1,3 @@
+A personal website created using HTML and CSS to introduce myself and showcase my skills, interests and learning journey.
+A planned project to organise subjects, assignments and study tasks in one place while practising programming logic.
+A beginner project to create a calculator that performs addition, subtraction, multiplication and division using Python.
